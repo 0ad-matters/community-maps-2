@@ -365,7 +365,7 @@ export function* genMapFertWithMountain(isMountain, mapSettings)
     );
 
     yield 80;
-    var planetm = currentBiome() == "generic/tropic" ? 8 : 1;
+    var planetm = currentBiome() == "generic/india" ? 8 : 1;
 
     g_Map.log("Creating stones decoration");
     createDecoration(

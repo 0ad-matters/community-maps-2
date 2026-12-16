@@ -252,7 +252,7 @@ export function* generateMap(mapSettings)
 
   var planetm = 1;
 
-  if (currentBiome() == "generic/tropic")
+  if (currentBiome() == "generic/india")
     planetm = 8;
 
   g_Map.log("Creating adornments");

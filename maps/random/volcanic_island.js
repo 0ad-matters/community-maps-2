@@ -318,7 +318,7 @@ yield 65;
 
 var planetm = 1;
 
-if (currentBiome() == "generic/tropic")
+if (currentBiome() == "generic/india")
 	planetm = 3;
 
 createDecoration(
